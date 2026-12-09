@@ -81,14 +81,14 @@ export default function ProductViewer() {
     animate();
 
     new MTLLoader().load(
-      "/models/chair.mtl",
+      `${import.meta.env.BASE_URL}models/chair.mtl`,
       (materials) => {
         if (disposed) return;
         materials.preload();
         const loader = new OBJLoader();
         loader.setMaterials(materials);
         loader.load(
-          "/models/chair.obj",
+          `${import.meta.env.BASE_URL}models/chair.obj`,
           (object) => {
             if (disposed) {
               disposeObject(object);

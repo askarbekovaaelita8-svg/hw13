@@ -15,7 +15,7 @@ export const relatedProducts: Product[] = [
     name: "Стул LINE",
     category: "Стул",
     price: 28_500,
-    image: "/images/line-chair.svg",
+    image: `${import.meta.env.BASE_URL}images/line-chair.svg`,
     imageAlt: "Стул LINE из светлого дерева",
   },
   {
@@ -23,7 +23,7 @@ export const relatedProducts: Product[] = [
     name: "Столик ARC",
     category: "Столик",
     price: 19_800,
-    image: "/images/arc-table.svg",
+    image: `${import.meta.env.BASE_URL}images/arc-table.svg`,
     imageAlt: "Журнальный столик ARC",
   },
   {
@@ -31,7 +31,7 @@ export const relatedProducts: Product[] = [
     name: "Светильник SOFT",
     category: "Освещение",
     price: 16_400,
-    image: "/images/soft-lamp.svg",
+    image: `${import.meta.env.BASE_URL}images/soft-lamp.svg`,
     imageAlt: "Настольный светильник SOFT",
   },
 ];

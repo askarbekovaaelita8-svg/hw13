@@ -37,7 +37,7 @@ export default function Cart({ items, isOpen, onClose, onChangeQuantity, onCheck
             <div className="cart-items">
               {items.map(({ product, quantity }) => (
                 <div className="cart-item" key={product.id}>
-                  <img src={product.image || "/images/line-chair.svg"} alt="" />
+                  <img src={product.image || `${import.meta.env.BASE_URL}images/line-chair.svg`} alt="" />
                   <div className="cart-item__info">
                     <span className="product-card__meta">{product.category}</span>
                     <strong>{product.name}</strong>
